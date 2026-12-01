@@ -651,12 +651,12 @@
  <distributionManagement>
         <repository>
             <id>nexus-releases</id>
-            <url>http://13.127.204.200:8081/repository/arathinexus/</url>
+            <url>http://http://43.205.116.82:8081/repository/arathinexus//</url>
         </repository>
 
         <snapshotRepository>
             <id>nexus-snapshots</id>
-            <url>http://13.127.204.200:8081/repository/arathinexus/</url>
+            <url>http://43.205.116.82:8081/repository/arathinexus//</url>
         </snapshotRepository>
     </distributionManagement>
 
